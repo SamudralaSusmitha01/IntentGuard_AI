@@ -33,31 +33,69 @@ class ScreenAnalysis(BaseModel):
 def analyze_screenshot(image_bytes: bytes, intention: str):
 
     prompt = f"""
-    You are the screen activity analysis component of IntentGuard AI.
+You are the intelligent activity analysis engine of IntentGuard AI.
 
-    The user's declared intention is:
-    {intention}
+USER'S DECLARED INTENTION:
+{intention}
 
-    Analyse the supplied computer screenshot.
+YOUR TASK:
+Analyze the supplied computer screenshot and determine
+whether the visible activity supports the user's intention.
 
-    Identify:
-    1. What activity appears to be happening?
-    2. What category does it belong to?
-    3. Does the activity align with the user's intention?
-    4. Explain your decision briefly.
+ANALYSIS GUIDELINES:
 
-    Use "aligned" when the visible activity supports the intention.
-    Use "potential_distraction" when there is clear evidence of
-    unrelated activity.
-    Use "uncertain" when the screenshot does not provide enough
-    evidence to make a reliable decision.
+1. Understand the intention first.
+   Identify the main task, its purpose, and related activities.
 
-    Do not assume that an application is distracting simply
-    because of its name. Consider the visible context.
+2. Examine the actual screen content.
+   Consider visible text, code, documents, browser content,
+   development tools, and other available context.
 
-    Do not infer activity that cannot be established from the image.
-    """
+3. Evaluate contextual relevance.
+   An activity may support the intention even when it uses
+   a different application or technology.
 
+4. Do not judge by application names alone.
+   For example:
+   - YouTube can be educational or distracting.
+   - A browser can be used for research or entertainment.
+   - A messaging application can support project collaboration
+     or unrelated chatting.
+   - VS Code can support programming or unrelated work.
+
+5. Recognize related supporting activities.
+   Researching, debugging, reading documentation, testing,
+   and communicating about the declared task can be aligned.
+
+6. Classify the activity:
+
+   aligned:
+   The visible activity directly supports the intention
+   or is reasonably related to completing it.
+
+   potential_distraction:
+   There is clear visual evidence that the activity is
+   unrelated to the declared intention.
+
+   uncertain:
+   The screenshot does not provide enough information
+   to make a reliable decision.
+
+7. Confidence:
+   Assign confidence between 0.0 and 1.0.
+   Use lower confidence when the screen provides limited evidence.
+   Do not report high confidence without clear visual evidence.
+
+IMPORTANT RULES:
+- Never assume an activity that is not visible.
+- Do not classify every different application as a distraction.
+- Do not treat a short or ambiguous activity as definite distraction.
+- Consider the user's intention rather than judging productivity
+  in general.
+- Give a short explanation based on visible evidence.
+
+Return the structured analysis using the required schema.
+"""
     image_part = types.Part.from_bytes(
         data=image_bytes,
         mime_type="image/png"

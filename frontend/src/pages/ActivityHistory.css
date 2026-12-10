@@ -1,0 +1,442 @@
+.activity-page {
+  width: 100%;
+}
+
+.activity-heading {
+  margin-bottom: 28px;
+}
+
+.activity-eyebrow {
+  display: block;
+  color: var(--color-primary);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  margin-bottom: 8px;
+}
+
+.activity-heading h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+.activity-heading p,
+.activity-section-heading p {
+  color: var(--color-text-secondary);
+  font-size: 13px;
+}
+
+.activity-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.activity-stat-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 20px;
+}
+
+.activity-stat-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.activity-stat-icon.purple {
+  color: #a99cff;
+  background: rgba(139, 124, 255, 0.13);
+}
+
+.activity-stat-icon.green {
+  color: var(--color-success);
+  background: rgba(52, 211, 153, 0.12);
+}
+
+.activity-stat-icon.blue {
+  color: #60a5fa;
+  background: rgba(96, 165, 250, 0.12);
+}
+
+.activity-stat-icon.orange {
+  color: var(--color-warning);
+  background: rgba(251, 191, 36, 0.12);
+}
+
+.activity-stat-card > span {
+  display: block;
+  color: var(--color-text-secondary);
+  font-size: 12px;
+  margin-bottom: 9px;
+}
+
+.activity-stat-card h2 {
+  font-size: 25px;
+  margin-bottom: 6px;
+}
+
+.activity-stat-card small {
+  color: var(--color-text-muted);
+  font-size: 11px;
+}
+
+.activity-history-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 22px;
+}
+
+.activity-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.activity-section-heading h2 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.activity-section-heading > span {
+  color: var(--color-text-secondary);
+  font-size: 12px;
+}
+
+.activity-toolbar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.activity-search {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 0 13px;
+  color: var(--color-text-muted);
+}
+
+.activity-search input {
+  width: 100%;
+  height: 42px;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--color-text-primary);
+  font-size: 13px;
+}
+
+.activity-search input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.activity-toolbar select {
+  background: var(--color-bg);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 0 12px;
+  font-size: 12px;
+  outline: none;
+}
+
+.activity-category-tabs {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: 10px;
+}
+
+.activity-category-tabs button {
+  background: transparent;
+  border: none;
+  color: var(--color-text-secondary);
+  padding: 11px 12px;
+  font-size: 12px;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+}
+
+.activity-category-tabs button.active {
+  color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
+}
+
+.activity-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 17px 4px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.activity-item:last-child {
+  border-bottom: none;
+}
+
+.activity-app-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+.activity-app-icon.development {
+  color: #a99cff;
+  background: rgba(139, 124, 255, 0.13);
+}
+
+.activity-app-icon.browser {
+  color: #60a5fa;
+  background: rgba(96, 165, 250, 0.12);
+}
+
+.activity-app-icon.entertainment {
+  color: #fb7185;
+  background: rgba(251, 113, 133, 0.12);
+}
+
+.activity-app-icon.productivity {
+  color: var(--color-success);
+  background: rgba(52, 211, 153, 0.12);
+}
+
+.activity-item-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.activity-item-content h3 {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.activity-item-content > p {
+  color: var(--color-text-secondary);
+  font-size: 12px;
+  margin-bottom: 9px;
+}
+
+.activity-item-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.activity-item-meta span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--color-text-muted);
+  font-size: 11px;
+}
+
+.activity-category-badge {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.activity-category-badge.development {
+  color: #a99cff;
+  background: rgba(139, 124, 255, 0.12);
+}
+
+.activity-category-badge.browser {
+  color: #60a5fa;
+  background: rgba(96, 165, 250, 0.12);
+}
+
+.activity-category-badge.entertainment {
+  color: #fb7185;
+  background: rgba(251, 113, 133, 0.12);
+}
+
+.activity-category-badge.productivity {
+  color: var(--color-success);
+  background: rgba(52, 211, 153, 0.12);
+}
+
+.activity-details-button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+  color: var(--color-text-secondary);
+  background: var(--color-surface-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.activity-details-button:hover {
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.activity-empty-state {
+  text-align: center;
+  padding: 45px 15px;
+  color: var(--color-text-muted);
+}
+
+.activity-empty-state h3 {
+  color: var(--color-text-primary);
+  font-size: 15px;
+  margin: 12px 0 6px;
+}
+
+.activity-empty-state p {
+  font-size: 12px;
+}
+
+.activity-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.activity-modal {
+  width: 100%;
+  max-width: 460px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-card);
+}
+
+.activity-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.activity-modal-header span {
+  color: var(--color-primary);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.activity-modal-header h2 {
+  font-size: 20px;
+  margin-top: 7px;
+}
+
+.activity-modal-header button {
+  display: flex;
+  padding: 7px;
+  color: var(--color-text-secondary);
+  background: var(--color-surface-elevated);
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.activity-detail-content {
+  padding: 20px 0;
+}
+
+.activity-detail-content > span {
+  display: block;
+  color: var(--color-text-muted);
+  font-size: 11px;
+  margin-bottom: 6px;
+}
+
+.activity-detail-content h3,
+.activity-detail-content p {
+  color: var(--color-text-primary);
+  font-size: 13px;
+  margin-bottom: 17px;
+  line-height: 1.6;
+}
+
+.activity-modal-close {
+  width: 100%;
+  padding: 11px;
+  color: white;
+  background: var(--color-primary);
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.activity-demo-note {
+  color: var(--color-text-muted);
+  text-align: center;
+  font-size: 11px;
+  margin: 15px 0;
+}
+
+@media (max-width: 1100px) {
+  .activity-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .activity-heading h1 {
+    font-size: 23px;
+  }
+
+  .activity-stats {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .activity-toolbar {
+    flex-direction: column;
+  }
+
+  .activity-toolbar select {
+    height: 42px;
+  }
+
+  .activity-item {
+    flex-wrap: wrap;
+  }
+
+  .activity-item-content {
+    flex-basis: calc(100% - 65px);
+  }
+
+  .activity-category-badge {
+    margin-left: 55px;
+  }
+
+  .activity-details-button {
+    margin-left: auto;
+  }
+}

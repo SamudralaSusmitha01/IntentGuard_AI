@@ -1,0 +1,124 @@
+﻿.recent-activity-card {
+  padding: 24px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.recent-activity-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.recent-activity-heading h3 {
+  margin: 8px 0 0;
+  color: var(--color-text-primary);
+  font-size: 19px;
+}
+
+.activity-view-button {
+  padding: 8px 13px;
+  color: var(--color-primary);
+  background: var(--color-primary-soft);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.activity-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.activity-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.activity-app-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  color: var(--color-text-secondary);
+  background: var(--color-surface-elevated);
+  border-radius: var(--radius-md);
+}
+
+.activity-details {
+  min-width: 0;
+  flex: 1;
+}
+
+.activity-details h4 {
+  margin: 0 0 5px;
+  color: var(--color-text-primary);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.activity-details p {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 11px;
+}
+
+.activity-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 7px;
+}
+
+.activity-status {
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.activity-status.focused {
+  color: var(--color-success);
+  background: rgba(52, 211, 153, 0.1);
+}
+
+.activity-status.distracted {
+  color: var(--color-danger);
+  background: rgba(251, 113, 133, 0.1);
+}
+
+.activity-time {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--color-text-muted);
+  font-size: 10px;
+}
+
+.activity-demo-note {
+  margin: 18px 0 0;
+  color: var(--color-text-muted);
+  font-size: 10px;
+}
+
+@media (max-width: 600px) {
+  .activity-item {
+    flex-wrap: wrap;
+  }
+
+  .activity-meta {
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    padding-left: 56px;
+  }
+}
